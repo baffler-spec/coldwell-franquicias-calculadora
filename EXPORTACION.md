@@ -1,10 +1,10 @@
 # Coldwell Banker — Calculadora de conversión
 
-Exportación de la versión publicada de Sites, actualizada el 24 de noviembre de 2026.
+Exportación de la versión publicada de Sites, actualizada el 10 de diciembre de 2026.
 
 - Proyecto Sites: `appgprj_6ab977cb92388191ab92d386fa97ef50`.
-- Versión publicada: 8.
-- Commit de origen: `cd046ace7152478b4bedf3556d0f548b8909c98c`.
+- Versión publicada: 9.
+- Commit de origen: `092ffc9ade0a40ae77a3c5a0ecd60862b1bfdff9`.
 - Código completo disponible directamente en este repositorio: `app/`, `components/`, `lib/`, `public/` y configuración de compilación.
 - Incluye los últimos ajustes de logotipo, títulos y botones; tipografías locales, fotografías, selección de territorio y formularios actualizados.
 - La lógica de cálculo conserva los archivos originales de la versión publicada.
@@ -28,3 +28,7 @@ El proyecto utiliza Vinext y Cloudflare Workers. Para alojarlo fuera de Sites de
 Se exportan los archivos fuente y recursos de la versión publicada, verificados por SHA de Git en EXPORTACION_MANIFIESTO.json. Se excluyen cachés de compilación, node_modules, credenciales y datos de prospectos. La configuración .openai/hosting.json conserva la identidad del sitio de origen.
 
 La exportación anterior en ZIP se sustituye por código y recursos explorables directamente; permanece recuperable en el historial de Git.
+
+## Ajuste de contacto — 10 de diciembre de 2026
+
+Se eliminó «Solo recibir mi ejercicio» del formulario y de las preferencias aceptadas por el servidor. El usuario debe elegir llamada o sesión de diagnóstico y proporcionar teléfono y consentimiento. «Guardar ejercicio en PDF» continúa disponible sin dejar datos. Se actualizaron textos y FAQ; cálculo y PDF permanecen sin cambios. Los registros históricos no se modifican. Publicar en Sites no actualiza automáticamente el servidor de coldwellbanker.com.mx.
