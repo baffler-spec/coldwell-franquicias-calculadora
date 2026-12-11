@@ -102,4 +102,6 @@ export const territories: Record<string,string[]> = {
     "Telchac"
   ]
 };
-export function validTerritory(state:string,city:string){return !!territories[state]?.includes(city)}
+// Baja California Sur is unavailable, even if an outdated catalog is reintroduced.
+export const availableStates = Object.keys(territories).filter(state=>state!=='Baja California Sur');
+export function validTerritory(state:string,city:string){return state!=='Baja California Sur' && !!territories[state]?.includes(city)}

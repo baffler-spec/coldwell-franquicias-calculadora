@@ -18,3 +18,7 @@ Seguimiento y contacto fusionados: un solo título “Sentémonos a trabajar en 
 ## 10 de diciembre de 2026 — Formulario solo para contacto
 
 Se retiró «Solo recibir mi ejercicio» y su registro desde el servidor. El formulario exige elegir llamada o sesión de diagnóstico, teléfono y consentimiento explícito; no hay selección de contacto predeterminada. La descarga directa en PDF sigue disponible sin datos de contacto. Se ajustaron textos y FAQ; no se modificaron cálculo, parámetros ni generación del PDF. Los registros históricos no se alteran.
+
+### Exclusión territorial reforzada
+
+Baja California Sur ya estaba fuera del catálogo. Se añade exclusión explícita en la lista visible de estados y en la validación del servidor, incluso ante una reintroducción accidental de un catálogo desactualizado. Baja California permanece disponible. Verificar ambos criterios al desplegar en el servidor oficial.

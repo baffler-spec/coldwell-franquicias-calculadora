@@ -1,7 +1,7 @@
 {
   "source_project_id": "appgprj_6ab977cb92388191ab92d386fa97ef50",
-  "source_commit": "092ffc9ade0a40ae77a3c5a0ecd60862b1bfdff9",
-  "site_version": 9,
+  "source_commit": "7f204d9ed9ec8ff5efbeffed2937ea5cfc873282",
+  "site_version": 10,
   "files": [
     {
       "path": ".env.example",
@@ -29,8 +29,8 @@
     },
     {
       "path": "ACTUALIZACION_CALCULADORA.md",
-      "size": 2832,
-      "sha": "0ed52d38ce8f3c992ca0a0702d3a6465f5ea501d",
+      "size": 3196,
+      "sha": "84d926feae03b03f8e5428e74fcfee3c3c368568",
       "mode": "100644"
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "path": "app/page.tsx",
-      "size": 22805,
-      "sha": "4fdaccfcb15b41bf8edd11ce21b1936bf155228c",
+      "size": 22812,
+      "sha": "b39f2b3355e008089ee8d900f54007f390f0ecd0",
       "mode": "100644"
     },
     {
@@ -563,8 +563,8 @@
     },
     {
       "path": "lib/territories.ts",
-      "size": 2091,
-      "sha": "9584c1ad8aa6f779e60b33f50e02f281d523dfed",
+      "size": 2310,
+      "sha": "fee7c9fa5e0650d36dbab93f9134b366a186fa04",
       "mode": "100644"
     },
     {
